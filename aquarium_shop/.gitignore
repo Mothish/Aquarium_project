@@ -1,0 +1,12 @@
+# Python stuff
+__pycache__/
+*.py[cod]
+venv/
+env/
+.env
+
+# Database
+db.sqlite3
+
+# Media (User uploads - we generally don't commit these to code)
+media/

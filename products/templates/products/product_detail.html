@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ product.name }}</title>
+</head>
+<body>
+    <h1>{{ product.name }}</h1>
+    <p>Category: {{ product.category }}</p>
+    <p>Price: ₹{{ product.price }}</p>
+    <p>Stock: {{ product.stock }}</p>
+    <p>Description: {{ product.description }}</p>
+    <p>Added on: {{ product.created_at }}</p>
+    <a href="{% url 'product_list' %}">Back to Products</a>
+</body>
+</html>
